@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "84452888141",
+    "project_id": "ssotest-e3343",
+    "storage_bucket": "ssotest-e3343.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84452888141:android:87163dfc560544e5915604",
+        "android_client_info": {
+          "package_name": "com.example.ssotest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoyD5M4xp75d5BI4fyBU2arS2TA6-A1_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
